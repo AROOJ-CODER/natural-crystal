@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 3px solid #00e5ff;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 3px;
+            color: #00e5ff;
+            text-transform: uppercase;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #00e5ff;
+            color: #0f2027;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><rect width="120" height="120" fill="%230f2027"/><rect x="20" y="40" width="80" height="40" fill="white" rx="5"/><circle cx="60" cy="60" r="10" fill="red"/></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            padding: 25px;
+            width: 280px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0, 229, 255, 0.4);
+        }
+
+        .card i {
+            font-size: 3rem;
+            color: #00e5ff;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+
+        .scoreboard {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.5);
+            margin: 20px;
+            border-radius: 10px;
+            border: 2px solid #00e5ff;
+        }
+
+        .score {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #00e5ff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>&#127951; Cricket World</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#players">Players</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>Welcome to the Gentlemen&#39;s Game</h2>
+        <p>Explore the thrill of cricket - the bat, the ball, and the roar of the crowd.</p>
+    </section>
+
+    <div class="scoreboard">
+        <h3>Match Scoreboard</h3>
+        <div class="score">India 185/4</div>
+        <p>Overs: 20.0 &bull; 4s: 12 &bull; 6s: 5</p>
+    </div>
+
+    <div class="container" id="players">
+        <div class="card">
+            <i>&#129354;</i>
+            <h3>Batting</h3>
+            <p>Master the art of scoring runs with perfect timing and strokes.</p>
+        </div>
+        <div class="card">
+            <i>&#127985;</i>
+            <h3>Bowling</h3>
+            <p>Dismiss batsmen with pace, spin and precision.</p>
+        </div>
+        <div class="card">
+            <i>&#9918;</i>
+            <h3>Fielding</h3>
+            <p>Save runs and take stunning catches to change the game.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Cricket World. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
