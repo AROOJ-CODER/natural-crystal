@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Natural Crystal</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">Natural Crystal</a>
+      <button id="nav-toggle" aria-label="menu">☰</button>
+      <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery1.html">Galleries</a>
+        <a href="gallery2.html">Discover</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact-main">
+    <h1>Get in Touch</h1>
+    <p>Have a question or a special request? Send us a message.</p>
+    <form id="contact-form" class="contact-form" novalidate>
+      <label>Name<input type="text" id="name" required /></label>
+      <label>Email<input type="email" id="email" required /></label>
+      <label>Message<textarea id="message" rows="6" required></textarea></label>
+      <button class="btn" type="submit">Send Message</button>
+      <p id="form-status" class="form-status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Natural Crystal</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
